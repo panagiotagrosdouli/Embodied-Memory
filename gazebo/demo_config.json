@@ -1,0 +1,47 @@
+{
+  "n": "Embodied-Memory",
+  "p": "embodied_memory",
+  "title": "Embodied Memory",
+  "mode": "memory",
+  "robots": 1,
+  "starts": [
+    [
+      0,
+      0
+    ]
+  ],
+  "color": "0.15 0.75 0.42 1",
+  "desc": "Native differential-drive robot visits the room selected by the existing Bayesian belief model. Room observations are scripted and the room goals are known coordinates; no camera detection or SLAM claim.",
+  "package": "embodied_memory",
+  "scope": "Native differential-drive robot visits the room selected by the existing Bayesian belief model. Room observations are scripted and the room goals are known coordinates; no camera detection or SLAM claim.",
+  "payload": {
+    "rooms": [
+      "hall",
+      "lab",
+      "office"
+    ],
+    "object": "mug",
+    "tick": 10,
+    "observations": [
+      {
+        "room": "lab",
+        "tick": 8,
+        "found": true
+      }
+    ]
+  },
+  "rooms": {
+    "hall": [
+      0.65,
+      0
+    ],
+    "lab": [
+      1.95,
+      0.65
+    ],
+    "office": [
+      1.95,
+      -0.65
+    ]
+  }
+}

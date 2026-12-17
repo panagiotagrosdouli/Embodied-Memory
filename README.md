@@ -1,5 +1,7 @@
 # Embodied-Memory
 
+**Native Gazebo / RViz2:** [Commissioning protocol](docs/NATIVE_DEMO.md) · [Native CI and recording](https://github.com/panagiotagrosdouli/Embodied-Memory/actions/workflows/native-demo.yml). Native evidence and mission outcome must be verified before claiming success.
+
 ## ROS 2 video demo
 
 [![Recorded algorithm demo](docs/demo/preview.png)](docs/demo/demo.mp4)
