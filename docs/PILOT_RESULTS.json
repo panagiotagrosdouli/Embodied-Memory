@@ -1,0 +1,20 @@
+{
+  "scope": "Single synthetic pilot run; not hardware or external validation",
+  "source": "GitHub Actions Python 3.12 job log",
+  "run_url": "https://github.com/panagiotagrosdouli/Embodied-Memory/actions/runs/50025781072",
+  "evaluated_commit": "d2a2fd8e0caad436cf5c44ccb4facb6853a96c57",
+  "seed": 42,
+  "steps": 100,
+  "unit_tests": {
+    "passed": 3,
+    "total": 3
+  },
+  "metrics": {
+    "queries": 100,
+    "static_mean_visits": 1.91,
+    "memory_mean_visits": 1.22,
+    "static_total": 191,
+    "memory_total": 122
+  },
+  "interpretation": "Pilot outcome; multiple independent seeds and stronger baselines required."
+}
