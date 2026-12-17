@@ -28,7 +28,7 @@ def main():
         assert responses["valid"]["ok"] and not responses["invalid"]["ok"]
         result=responses["valid"]["result"]
         assert result["ranked_rooms"][0]=="lab"
-    assert abs(sum(result["probabilities"].values())-1)<1e-8
+        assert abs(sum(result["probabilities"].values())-1)<1e-8
         out=Path("results/ros-smoke.json");out.parent.mkdir(exist_ok=True)
         out.write_text(json.dumps({"scope":"ROS 2 DDS round-trip with synthetic fixture","responses":responses},indent=2)+"\n")
         print(out.read_text())
