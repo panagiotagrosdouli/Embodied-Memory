@@ -1,5 +1,12 @@
 # Embodied-Memory
 
+## Stabilized chassis — independent goal validation
+
+[![Actual stabilized Gazebo recording](docs/native-stable/preview.png)](docs/native-stable/mission.mp4)
+
+[New native MP4](docs/native-stable/mission.mp4) · [Measured waypoint error](docs/native-stable/mission.json) · [CI](https://github.com/panagiotagrosdouli/Embodied-Memory/actions/runs/50048764073). Ground-truth target error 0.086 m passed the 0.23 m criterion. Room observations remain scripted; no visual object detection or hardware claim.
+
+
 ## Actual Gazebo + RViz2 recording
 
 [![Native Gazebo and RViz2 desktop capture](docs/native/preview.png)](docs/native/mission.mp4)
