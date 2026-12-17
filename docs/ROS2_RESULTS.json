@@ -1,0 +1,21 @@
+{
+  "scope": "Observed GitHub Actions output; DDS synthetic fixture, not physical hardware",
+  "run": "https://github.com/panagiotagrosdouli/Embodied-Memory/actions/runs/50031719206",
+  "job": 154230934755,
+  "tests_passed": 11,
+  "valid_request_passed": true,
+  "invalid_request_rejected": true,
+  "valid_result": {
+    "ranked_rooms": [
+      "lab",
+      "hall",
+      "office"
+    ],
+    "probabilities": {
+      "hall": 0.06333333333333331,
+      "lab": 0.8733333333333334,
+      "office": 0.06333333333333331
+    }
+  },
+  "benchmark_run": "https://github.com/panagiotagrosdouli/Embodied-Memory/actions/runs/50030719367"
+}
