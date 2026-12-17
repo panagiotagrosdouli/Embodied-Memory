@@ -1,0 +1,16 @@
+{
+  "rooms": [
+    "hall",
+    "lab",
+    "office"
+  ],
+  "object": "mug",
+  "tick": 10,
+  "observations": [
+    {
+      "room": "lab",
+      "tick": 8,
+      "found": true
+    }
+  ]
+}
