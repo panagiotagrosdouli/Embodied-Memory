@@ -1,0 +1,1303 @@
+{
+  "project": "Embodied Memory",
+  "scope": "actual ROS 2 DDS responses to synthetic algorithm inputs; not physical robot footage",
+  "frames": [
+    {
+      "label": "Observation replay / mug search",
+      "payload": {
+        "rooms": [
+          "hall",
+          "lab",
+          "office",
+          "kitchen"
+        ],
+        "object": "mug",
+        "tick": 0,
+        "observations": []
+      },
+      "reply": {
+        "id": "demo-0",
+        "ok": true,
+        "result": {
+          "ranked_rooms": [
+            "hall",
+            "lab",
+            "office",
+            "kitchen"
+          ],
+          "probabilities": {
+            "hall": 0.25,
+            "lab": 0.25,
+            "office": 0.25,
+            "kitchen": 0.25
+          }
+        }
+      },
+      "roundtrip_ms": 89.19827100001498
+    },
+    {
+      "label": "Observation replay / mug search",
+      "payload": {
+        "rooms": [
+          "hall",
+          "lab",
+          "office",
+          "kitchen"
+        ],
+        "object": "mug",
+        "tick": 1,
+        "observations": []
+      },
+      "reply": {
+        "id": "demo-1",
+        "ok": true,
+        "result": {
+          "ranked_rooms": [
+            "hall",
+            "lab",
+            "office",
+            "kitchen"
+          ],
+          "probabilities": {
+            "hall": 0.25,
+            "lab": 0.25,
+            "office": 0.25,
+            "kitchen": 0.25
+          }
+        }
+      },
+      "roundtrip_ms": 0.22962599999232225
+    },
+    {
+      "label": "Observation replay / mug search",
+      "payload": {
+        "rooms": [
+          "hall",
+          "lab",
+          "office",
+          "kitchen"
+        ],
+        "object": "mug",
+        "tick": 2,
+        "observations": []
+      },
+      "reply": {
+        "id": "demo-2",
+        "ok": true,
+        "result": {
+          "ranked_rooms": [
+            "hall",
+            "lab",
+            "office",
+            "kitchen"
+          ],
+          "probabilities": {
+            "hall": 0.25,
+            "lab": 0.25,
+            "office": 0.25,
+            "kitchen": 0.25
+          }
+        }
+      },
+      "roundtrip_ms": 0.18036199998050506
+    },
+    {
+      "label": "Observation replay / mug search",
+      "payload": {
+        "rooms": [
+          "hall",
+          "lab",
+          "office",
+          "kitchen"
+        ],
+        "object": "mug",
+        "tick": 3,
+        "observations": [
+          {
+            "room": "lab",
+            "tick": 3,
+            "found": true
+          }
+        ]
+      },
+      "reply": {
+        "id": "demo-3",
+        "ok": true,
+        "result": {
+          "ranked_rooms": [
+            "lab",
+            "hall",
+            "office",
+            "kitchen"
+          ],
+          "probabilities": {
+            "hall": 0.0,
+            "lab": 1.0,
+            "office": 0.0,
+            "kitchen": 0.0
+          }
+        }
+      },
+      "roundtrip_ms": 0.15275100000167185
+    },
+    {
+      "label": "Observation replay / mug search",
+      "payload": {
+        "rooms": [
+          "hall",
+          "lab",
+          "office",
+          "kitchen"
+        ],
+        "object": "mug",
+        "tick": 4,
+        "observations": [
+          {
+            "room": "lab",
+            "tick": 3,
+            "found": true
+          }
+        ]
+      },
+      "reply": {
+        "id": "demo-4",
+        "ok": true,
+        "result": {
+          "ranked_rooms": [
+            "lab",
+            "hall",
+            "office",
+            "kitchen"
+          ],
+          "probabilities": {
+            "hall": 0.024999999999999994,
+            "lab": 0.925,
+            "office": 0.024999999999999994,
+            "kitchen": 0.024999999999999994
+          }
+        }
+      },
+      "roundtrip_ms": 0.14904500000056942
+    },
+    {
+      "label": "Observation replay / mug search",
+      "payload": {
+        "rooms": [
+          "hall",
+          "lab",
+          "office",
+          "kitchen"
+        ],
+        "object": "mug",
+        "tick": 5,
+        "observations": [
+          {
+            "room": "lab",
+            "tick": 3,
+            "found": true
+          }
+        ]
+      },
+      "reply": {
+        "id": "demo-5",
+        "ok": true,
+        "result": {
+          "ranked_rooms": [
+            "lab",
+            "hall",
+            "office",
+            "kitchen"
+          ],
+          "probabilities": {
+            "hall": 0.04749999999999999,
+            "lab": 0.8575,
+            "office": 0.04749999999999999,
+            "kitchen": 0.04749999999999999
+          }
+        }
+      },
+      "roundtrip_ms": 0.14031199998498778
+    },
+    {
+      "label": "Observation replay / mug search",
+      "payload": {
+        "rooms": [
+          "hall",
+          "lab",
+          "office",
+          "kitchen"
+        ],
+        "object": "mug",
+        "tick": 6,
+        "observations": [
+          {
+            "room": "lab",
+            "tick": 3,
+            "found": true
+          }
+        ]
+      },
+      "reply": {
+        "id": "demo-6",
+        "ok": true,
+        "result": {
+          "ranked_rooms": [
+            "lab",
+            "hall",
+            "office",
+            "kitchen"
+          ],
+          "probabilities": {
+            "hall": 0.06774999999999998,
+            "lab": 0.7967500000000001,
+            "office": 0.06774999999999998,
+            "kitchen": 0.06774999999999998
+          }
+        }
+      },
+      "roundtrip_ms": 0.1370070000064061
+    },
+    {
+      "label": "Observation replay / mug search",
+      "payload": {
+        "rooms": [
+          "hall",
+          "lab",
+          "office",
+          "kitchen"
+        ],
+        "object": "mug",
+        "tick": 7,
+        "observations": [
+          {
+            "room": "lab",
+            "tick": 3,
+            "found": true
+          }
+        ]
+      },
+      "reply": {
+        "id": "demo-7",
+        "ok": true,
+        "result": {
+          "ranked_rooms": [
+            "lab",
+            "hall",
+            "office",
+            "kitchen"
+          ],
+          "probabilities": {
+            "hall": 0.085975,
+            "lab": 0.742075,
+            "office": 0.085975,
+            "kitchen": 0.085975
+          }
+        }
+      },
+      "roundtrip_ms": 0.1359550000188392
+    },
+    {
+      "label": "Observation replay / mug search",
+      "payload": {
+        "rooms": [
+          "hall",
+          "lab",
+          "office",
+          "kitchen"
+        ],
+        "object": "mug",
+        "tick": 8,
+        "observations": [
+          {
+            "room": "lab",
+            "tick": 3,
+            "found": true
+          }
+        ]
+      },
+      "reply": {
+        "id": "demo-8",
+        "ok": true,
+        "result": {
+          "ranked_rooms": [
+            "lab",
+            "hall",
+            "office",
+            "kitchen"
+          ],
+          "probabilities": {
+            "hall": 0.10237749999999998,
+            "lab": 0.6928675000000001,
+            "office": 0.10237749999999998,
+            "kitchen": 0.10237749999999998
+          }
+        }
+      },
+      "roundtrip_ms": 0.1319790000025023
+    },
+    {
+      "label": "Observation replay / mug search",
+      "payload": {
+        "rooms": [
+          "hall",
+          "lab",
+          "office",
+          "kitchen"
+        ],
+        "object": "mug",
+        "tick": 9,
+        "observations": [
+          {
+            "room": "lab",
+            "tick": 3,
+            "found": true
+          }
+        ]
+      },
+      "reply": {
+        "id": "demo-9",
+        "ok": true,
+        "result": {
+          "ranked_rooms": [
+            "lab",
+            "hall",
+            "office",
+            "kitchen"
+          ],
+          "probabilities": {
+            "hall": 0.11713974999999999,
+            "lab": 0.64858075,
+            "office": 0.11713974999999999,
+            "kitchen": 0.11713974999999999
+          }
+        }
+      },
+      "roundtrip_ms": 0.18862400000330126
+    },
+    {
+      "label": "Observation replay / mug search",
+      "payload": {
+        "rooms": [
+          "hall",
+          "lab",
+          "office",
+          "kitchen"
+        ],
+        "object": "mug",
+        "tick": 10,
+        "observations": [
+          {
+            "room": "lab",
+            "tick": 3,
+            "found": true
+          }
+        ]
+      },
+      "reply": {
+        "id": "demo-10",
+        "ok": true,
+        "result": {
+          "ranked_rooms": [
+            "lab",
+            "hall",
+            "office",
+            "kitchen"
+          ],
+          "probabilities": {
+            "hall": 0.13042577499999997,
+            "lab": 0.6087226750000001,
+            "office": 0.13042577499999997,
+            "kitchen": 0.13042577499999997
+          }
+        }
+      },
+      "roundtrip_ms": 0.14915400001314083
+    },
+    {
+      "label": "Observation replay / mug search",
+      "payload": {
+        "rooms": [
+          "hall",
+          "lab",
+          "office",
+          "kitchen"
+        ],
+        "object": "mug",
+        "tick": 11,
+        "observations": [
+          {
+            "room": "lab",
+            "tick": 3,
+            "found": true
+          }
+        ]
+      },
+      "reply": {
+        "id": "demo-11",
+        "ok": true,
+        "result": {
+          "ranked_rooms": [
+            "lab",
+            "hall",
+            "office",
+            "kitchen"
+          ],
+          "probabilities": {
+            "hall": 0.14238319749999997,
+            "lab": 0.5728504075,
+            "office": 0.14238319749999997,
+            "kitchen": 0.14238319749999997
+          }
+        }
+      },
+      "roundtrip_ms": 0.14593999998169238
+    },
+    {
+      "label": "Observation replay / mug search",
+      "payload": {
+        "rooms": [
+          "hall",
+          "lab",
+          "office",
+          "kitchen"
+        ],
+        "object": "mug",
+        "tick": 12,
+        "observations": [
+          {
+            "room": "lab",
+            "tick": 3,
+            "found": true
+          }
+        ]
+      },
+      "reply": {
+        "id": "demo-12",
+        "ok": true,
+        "result": {
+          "ranked_rooms": [
+            "lab",
+            "hall",
+            "office",
+            "kitchen"
+          ],
+          "probabilities": {
+            "hall": 0.15314487774999996,
+            "lab": 0.5405653667500001,
+            "office": 0.15314487774999996,
+            "kitchen": 0.15314487774999996
+          }
+        }
+      },
+      "roundtrip_ms": 0.1352239999903304
+    },
+    {
+      "label": "Observation replay / mug search",
+      "payload": {
+        "rooms": [
+          "hall",
+          "lab",
+          "office",
+          "kitchen"
+        ],
+        "object": "mug",
+        "tick": 13,
+        "observations": [
+          {
+            "room": "lab",
+            "tick": 3,
+            "found": true
+          },
+          {
+            "room": "lab",
+            "tick": 13,
+            "found": false
+          }
+        ]
+      },
+      "reply": {
+        "id": "demo-13",
+        "ok": true,
+        "result": {
+          "ranked_rooms": [
+            "hall",
+            "office",
+            "kitchen",
+            "lab"
+          ],
+          "probabilities": {
+            "hall": 0.3333333333333333,
+            "lab": 0.0,
+            "office": 0.3333333333333333,
+            "kitchen": 0.3333333333333333
+          }
+        }
+      },
+      "roundtrip_ms": 0.1389500000072985
+    },
+    {
+      "label": "Observation replay / mug search",
+      "payload": {
+        "rooms": [
+          "hall",
+          "lab",
+          "office",
+          "kitchen"
+        ],
+        "object": "mug",
+        "tick": 14,
+        "observations": [
+          {
+            "room": "lab",
+            "tick": 3,
+            "found": true
+          },
+          {
+            "room": "lab",
+            "tick": 13,
+            "found": false
+          }
+        ]
+      },
+      "reply": {
+        "id": "demo-14",
+        "ok": true,
+        "result": {
+          "ranked_rooms": [
+            "hall",
+            "office",
+            "kitchen",
+            "lab"
+          ],
+          "probabilities": {
+            "hall": 0.32499999999999996,
+            "lab": 0.024999999999999994,
+            "office": 0.32499999999999996,
+            "kitchen": 0.32499999999999996
+          }
+        }
+      },
+      "roundtrip_ms": 0.15143900000680333
+    },
+    {
+      "label": "Observation replay / mug search",
+      "payload": {
+        "rooms": [
+          "hall",
+          "lab",
+          "office",
+          "kitchen"
+        ],
+        "object": "mug",
+        "tick": 15,
+        "observations": [
+          {
+            "room": "lab",
+            "tick": 3,
+            "found": true
+          },
+          {
+            "room": "lab",
+            "tick": 13,
+            "found": false
+          }
+        ]
+      },
+      "reply": {
+        "id": "demo-15",
+        "ok": true,
+        "result": {
+          "ranked_rooms": [
+            "hall",
+            "office",
+            "kitchen",
+            "lab"
+          ],
+          "probabilities": {
+            "hall": 0.3175,
+            "lab": 0.04749999999999999,
+            "office": 0.3175,
+            "kitchen": 0.3175
+          }
+        }
+      },
+      "roundtrip_ms": 0.15551500001720342
+    },
+    {
+      "label": "Observation replay / mug search",
+      "payload": {
+        "rooms": [
+          "hall",
+          "lab",
+          "office",
+          "kitchen"
+        ],
+        "object": "mug",
+        "tick": 16,
+        "observations": [
+          {
+            "room": "lab",
+            "tick": 3,
+            "found": true
+          },
+          {
+            "room": "lab",
+            "tick": 13,
+            "found": false
+          }
+        ]
+      },
+      "reply": {
+        "id": "demo-16",
+        "ok": true,
+        "result": {
+          "ranked_rooms": [
+            "hall",
+            "office",
+            "kitchen",
+            "lab"
+          ],
+          "probabilities": {
+            "hall": 0.31074999999999997,
+            "lab": 0.06774999999999998,
+            "office": 0.31074999999999997,
+            "kitchen": 0.31074999999999997
+          }
+        }
+      },
+      "roundtrip_ms": 0.13969100001531842
+    },
+    {
+      "label": "Observation replay / mug search",
+      "payload": {
+        "rooms": [
+          "hall",
+          "lab",
+          "office",
+          "kitchen"
+        ],
+        "object": "mug",
+        "tick": 17,
+        "observations": [
+          {
+            "room": "lab",
+            "tick": 3,
+            "found": true
+          },
+          {
+            "room": "lab",
+            "tick": 13,
+            "found": false
+          }
+        ]
+      },
+      "reply": {
+        "id": "demo-17",
+        "ok": true,
+        "result": {
+          "ranked_rooms": [
+            "hall",
+            "office",
+            "kitchen",
+            "lab"
+          ],
+          "probabilities": {
+            "hall": 0.30467500000000003,
+            "lab": 0.085975,
+            "office": 0.30467500000000003,
+            "kitchen": 0.30467500000000003
+          }
+        }
+      },
+      "roundtrip_ms": 0.13556400000425128
+    },
+    {
+      "label": "Observation replay / mug search",
+      "payload": {
+        "rooms": [
+          "hall",
+          "lab",
+          "office",
+          "kitchen"
+        ],
+        "object": "mug",
+        "tick": 18,
+        "observations": [
+          {
+            "room": "lab",
+            "tick": 3,
+            "found": true
+          },
+          {
+            "room": "lab",
+            "tick": 13,
+            "found": false
+          },
+          {
+            "room": "office",
+            "tick": 18,
+            "found": true
+          }
+        ]
+      },
+      "reply": {
+        "id": "demo-18",
+        "ok": true,
+        "result": {
+          "ranked_rooms": [
+            "office",
+            "hall",
+            "lab",
+            "kitchen"
+          ],
+          "probabilities": {
+            "hall": 0.0,
+            "lab": 0.0,
+            "office": 1.0,
+            "kitchen": 0.0
+          }
+        }
+      },
+      "roundtrip_ms": 0.13489299999491777
+    },
+    {
+      "label": "Observation replay / mug search",
+      "payload": {
+        "rooms": [
+          "hall",
+          "lab",
+          "office",
+          "kitchen"
+        ],
+        "object": "mug",
+        "tick": 19,
+        "observations": [
+          {
+            "room": "lab",
+            "tick": 3,
+            "found": true
+          },
+          {
+            "room": "lab",
+            "tick": 13,
+            "found": false
+          },
+          {
+            "room": "office",
+            "tick": 18,
+            "found": true
+          }
+        ]
+      },
+      "reply": {
+        "id": "demo-19",
+        "ok": true,
+        "result": {
+          "ranked_rooms": [
+            "office",
+            "hall",
+            "lab",
+            "kitchen"
+          ],
+          "probabilities": {
+            "hall": 0.024999999999999994,
+            "lab": 0.024999999999999994,
+            "office": 0.925,
+            "kitchen": 0.024999999999999994
+          }
+        }
+      },
+      "roundtrip_ms": 0.14838399999916874
+    },
+    {
+      "label": "Observation replay / mug search",
+      "payload": {
+        "rooms": [
+          "hall",
+          "lab",
+          "office",
+          "kitchen"
+        ],
+        "object": "mug",
+        "tick": 20,
+        "observations": [
+          {
+            "room": "lab",
+            "tick": 3,
+            "found": true
+          },
+          {
+            "room": "lab",
+            "tick": 13,
+            "found": false
+          },
+          {
+            "room": "office",
+            "tick": 18,
+            "found": true
+          }
+        ]
+      },
+      "reply": {
+        "id": "demo-20",
+        "ok": true,
+        "result": {
+          "ranked_rooms": [
+            "office",
+            "hall",
+            "lab",
+            "kitchen"
+          ],
+          "probabilities": {
+            "hall": 0.04749999999999999,
+            "lab": 0.04749999999999999,
+            "office": 0.8575,
+            "kitchen": 0.04749999999999999
+          }
+        }
+      },
+      "roundtrip_ms": 0.13320100001124047
+    },
+    {
+      "label": "Observation replay / mug search",
+      "payload": {
+        "rooms": [
+          "hall",
+          "lab",
+          "office",
+          "kitchen"
+        ],
+        "object": "mug",
+        "tick": 21,
+        "observations": [
+          {
+            "room": "lab",
+            "tick": 3,
+            "found": true
+          },
+          {
+            "room": "lab",
+            "tick": 13,
+            "found": false
+          },
+          {
+            "room": "office",
+            "tick": 18,
+            "found": true
+          }
+        ]
+      },
+      "reply": {
+        "id": "demo-21",
+        "ok": true,
+        "result": {
+          "ranked_rooms": [
+            "office",
+            "hall",
+            "lab",
+            "kitchen"
+          ],
+          "probabilities": {
+            "hall": 0.06774999999999998,
+            "lab": 0.06774999999999998,
+            "office": 0.7967500000000001,
+            "kitchen": 0.06774999999999998
+          }
+        }
+      },
+      "roundtrip_ms": 0.14677199999368895
+    },
+    {
+      "label": "Observation replay / mug search",
+      "payload": {
+        "rooms": [
+          "hall",
+          "lab",
+          "office",
+          "kitchen"
+        ],
+        "object": "mug",
+        "tick": 22,
+        "observations": [
+          {
+            "room": "lab",
+            "tick": 3,
+            "found": true
+          },
+          {
+            "room": "lab",
+            "tick": 13,
+            "found": false
+          },
+          {
+            "room": "office",
+            "tick": 18,
+            "found": true
+          }
+        ]
+      },
+      "reply": {
+        "id": "demo-22",
+        "ok": true,
+        "result": {
+          "ranked_rooms": [
+            "office",
+            "hall",
+            "lab",
+            "kitchen"
+          ],
+          "probabilities": {
+            "hall": 0.085975,
+            "lab": 0.085975,
+            "office": 0.742075,
+            "kitchen": 0.085975
+          }
+        }
+      },
+      "roundtrip_ms": 0.15310100002352556
+    },
+    {
+      "label": "Observation replay / mug search",
+      "payload": {
+        "rooms": [
+          "hall",
+          "lab",
+          "office",
+          "kitchen"
+        ],
+        "object": "mug",
+        "tick": 23,
+        "observations": [
+          {
+            "room": "lab",
+            "tick": 3,
+            "found": true
+          },
+          {
+            "room": "lab",
+            "tick": 13,
+            "found": false
+          },
+          {
+            "room": "office",
+            "tick": 18,
+            "found": true
+          }
+        ]
+      },
+      "reply": {
+        "id": "demo-23",
+        "ok": true,
+        "result": {
+          "ranked_rooms": [
+            "office",
+            "hall",
+            "lab",
+            "kitchen"
+          ],
+          "probabilities": {
+            "hall": 0.10237749999999998,
+            "lab": 0.10237749999999998,
+            "office": 0.6928675000000001,
+            "kitchen": 0.10237749999999998
+          }
+        }
+      },
+      "roundtrip_ms": 0.1357449999943583
+    },
+    {
+      "label": "Observation replay / mug search",
+      "payload": {
+        "rooms": [
+          "hall",
+          "lab",
+          "office",
+          "kitchen"
+        ],
+        "object": "mug",
+        "tick": 24,
+        "observations": [
+          {
+            "room": "lab",
+            "tick": 3,
+            "found": true
+          },
+          {
+            "room": "lab",
+            "tick": 13,
+            "found": false
+          },
+          {
+            "room": "office",
+            "tick": 18,
+            "found": true
+          }
+        ]
+      },
+      "reply": {
+        "id": "demo-24",
+        "ok": true,
+        "result": {
+          "ranked_rooms": [
+            "office",
+            "hall",
+            "lab",
+            "kitchen"
+          ],
+          "probabilities": {
+            "hall": 0.11713974999999999,
+            "lab": 0.11713974999999999,
+            "office": 0.64858075,
+            "kitchen": 0.11713974999999999
+          }
+        }
+      },
+      "roundtrip_ms": 0.1473119999957362
+    },
+    {
+      "label": "Observation replay / mug search",
+      "payload": {
+        "rooms": [
+          "hall",
+          "lab",
+          "office",
+          "kitchen"
+        ],
+        "object": "mug",
+        "tick": 25,
+        "observations": [
+          {
+            "room": "lab",
+            "tick": 3,
+            "found": true
+          },
+          {
+            "room": "lab",
+            "tick": 13,
+            "found": false
+          },
+          {
+            "room": "office",
+            "tick": 18,
+            "found": true
+          }
+        ]
+      },
+      "reply": {
+        "id": "demo-25",
+        "ok": true,
+        "result": {
+          "ranked_rooms": [
+            "office",
+            "hall",
+            "lab",
+            "kitchen"
+          ],
+          "probabilities": {
+            "hall": 0.13042577499999997,
+            "lab": 0.13042577499999997,
+            "office": 0.6087226750000001,
+            "kitchen": 0.13042577499999997
+          }
+        }
+      },
+      "roundtrip_ms": 0.1315590000103839
+    },
+    {
+      "label": "Observation replay / mug search",
+      "payload": {
+        "rooms": [
+          "hall",
+          "lab",
+          "office",
+          "kitchen"
+        ],
+        "object": "mug",
+        "tick": 26,
+        "observations": [
+          {
+            "room": "lab",
+            "tick": 3,
+            "found": true
+          },
+          {
+            "room": "lab",
+            "tick": 13,
+            "found": false
+          },
+          {
+            "room": "office",
+            "tick": 18,
+            "found": true
+          }
+        ]
+      },
+      "reply": {
+        "id": "demo-26",
+        "ok": true,
+        "result": {
+          "ranked_rooms": [
+            "office",
+            "hall",
+            "lab",
+            "kitchen"
+          ],
+          "probabilities": {
+            "hall": 0.14238319749999997,
+            "lab": 0.14238319749999997,
+            "office": 0.5728504075,
+            "kitchen": 0.14238319749999997
+          }
+        }
+      },
+      "roundtrip_ms": 0.14695100000494676
+    },
+    {
+      "label": "Observation replay / mug search",
+      "payload": {
+        "rooms": [
+          "hall",
+          "lab",
+          "office",
+          "kitchen"
+        ],
+        "object": "mug",
+        "tick": 27,
+        "observations": [
+          {
+            "room": "lab",
+            "tick": 3,
+            "found": true
+          },
+          {
+            "room": "lab",
+            "tick": 13,
+            "found": false
+          },
+          {
+            "room": "office",
+            "tick": 18,
+            "found": true
+          }
+        ]
+      },
+      "reply": {
+        "id": "demo-27",
+        "ok": true,
+        "result": {
+          "ranked_rooms": [
+            "office",
+            "hall",
+            "lab",
+            "kitchen"
+          ],
+          "probabilities": {
+            "hall": 0.15314487774999996,
+            "lab": 0.15314487774999996,
+            "office": 0.5405653667500001,
+            "kitchen": 0.15314487774999996
+          }
+        }
+      },
+      "roundtrip_ms": 0.13189899999588306
+    },
+    {
+      "label": "Observation replay / mug search",
+      "payload": {
+        "rooms": [
+          "hall",
+          "lab",
+          "office",
+          "kitchen"
+        ],
+        "object": "mug",
+        "tick": 28,
+        "observations": [
+          {
+            "room": "lab",
+            "tick": 3,
+            "found": true
+          },
+          {
+            "room": "lab",
+            "tick": 13,
+            "found": false
+          },
+          {
+            "room": "office",
+            "tick": 18,
+            "found": true
+          }
+        ]
+      },
+      "reply": {
+        "id": "demo-28",
+        "ok": true,
+        "result": {
+          "ranked_rooms": [
+            "office",
+            "hall",
+            "lab",
+            "kitchen"
+          ],
+          "probabilities": {
+            "hall": 0.162830389975,
+            "lab": 0.162830389975,
+            "office": 0.5115088300750001,
+            "kitchen": 0.162830389975
+          }
+        }
+      },
+      "roundtrip_ms": 0.1460500000121101
+    },
+    {
+      "label": "Observation replay / mug search",
+      "payload": {
+        "rooms": [
+          "hall",
+          "lab",
+          "office",
+          "kitchen"
+        ],
+        "object": "mug",
+        "tick": 29,
+        "observations": [
+          {
+            "room": "lab",
+            "tick": 3,
+            "found": true
+          },
+          {
+            "room": "lab",
+            "tick": 13,
+            "found": false
+          },
+          {
+            "room": "office",
+            "tick": 18,
+            "found": true
+          }
+        ]
+      },
+      "reply": {
+        "id": "demo-29",
+        "ok": true,
+        "result": {
+          "ranked_rooms": [
+            "office",
+            "hall",
+            "lab",
+            "kitchen"
+          ],
+          "probabilities": {
+            "hall": 0.17154735097749998,
+            "lab": 0.17154735097749998,
+            "office": 0.4853579470675,
+            "kitchen": 0.17154735097749998
+          }
+        }
+      },
+      "roundtrip_ms": 0.16218400000411748
+    }
+  ]
+}
