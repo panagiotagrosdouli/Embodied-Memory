@@ -1,0 +1,66 @@
+{
+  "run": "https://github.com/panagiotagrosdouli/Embodied-Memory/actions/runs/50036180525",
+  "job": 154246272594,
+  "source": "observed completed GitHub Actions job summary; full data and provenance in workflow artifact",
+  "result": {
+    "scope": "external simulator annotation endpoint prediction, not ObjectNav success or temporal relocation",
+    "source_commit": "f3c4f35bc397aff4d5236e269efe3ff41f6d218e",
+    "rows": [
+      {
+        "file": "FloorPlan_Val1_1.json.gz",
+        "url": "https://raw.githubusercontent.com/allenai/robothor-challenge/f3c4f35bc397aff4d5236e269efe3ff41f6d218e/dataset/val/episodes/FloorPlan_Val1_1.json.gz",
+        "sha256": "6cd66a9ee88cffc585dc2a22ed5f7c6ba1f321bbae61c17724cecfe3c456e669",
+        "metrics": {
+          "episodes": 120,
+          "scored_after_first_observation": 108,
+          "frequency_hits": 86,
+          "last_seen_hits": 83
+        }
+      },
+      {
+        "file": "FloorPlan_Val1_2.json.gz",
+        "url": "https://raw.githubusercontent.com/allenai/robothor-challenge/f3c4f35bc397aff4d5236e269efe3ff41f6d218e/dataset/val/episodes/FloorPlan_Val1_2.json.gz",
+        "sha256": "6a081aa3974e86c9c5ce81f8a76ed3f7d2d9f5895a8eba41654002ec5bf42e93",
+        "metrics": {
+          "episodes": 120,
+          "scored_after_first_observation": 108,
+          "frequency_hits": 89,
+          "last_seen_hits": 87
+        }
+      },
+      {
+        "file": "FloorPlan_Val1_3.json.gz",
+        "url": "https://raw.githubusercontent.com/allenai/robothor-challenge/f3c4f35bc397aff4d5236e269efe3ff41f6d218e/dataset/val/episodes/FloorPlan_Val1_3.json.gz",
+        "sha256": "36dc011afb3a820d6d1e0a7bb358272326e9bf8221628639d9bc95de0726c6bf",
+        "metrics": {
+          "episodes": 120,
+          "scored_after_first_observation": 108,
+          "frequency_hits": 94,
+          "last_seen_hits": 88
+        }
+      },
+      {
+        "file": "FloorPlan_Val1_4.json.gz",
+        "url": "https://raw.githubusercontent.com/allenai/robothor-challenge/f3c4f35bc397aff4d5236e269efe3ff41f6d218e/dataset/val/episodes/FloorPlan_Val1_4.json.gz",
+        "sha256": "f6fb94677d057140c9755d33fd8f2fecbe8c678a5917a3713bae4ee6955144bf",
+        "metrics": {
+          "episodes": 120,
+          "scored_after_first_observation": 108,
+          "frequency_hits": 102,
+          "last_seen_hits": 102
+        }
+      },
+      {
+        "file": "FloorPlan_Val1_5.json.gz",
+        "url": "https://raw.githubusercontent.com/allenai/robothor-challenge/f3c4f35bc397aff4d5236e269efe3ff41f6d218e/dataset/val/episodes/FloorPlan_Val1_5.json.gz",
+        "sha256": "a640bc6cb79ab3339365619ad210248761534c1b189f4d2d36ea59112a793fe0",
+        "metrics": {
+          "episodes": 120,
+          "scored_after_first_observation": 108,
+          "frequency_hits": 88,
+          "last_seen_hits": 91
+        }
+      }
+    ]
+  }
+}
