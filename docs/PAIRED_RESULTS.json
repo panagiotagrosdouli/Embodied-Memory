@@ -1,0 +1,136 @@
+{
+  "run": "https://github.com/panagiotagrosdouli/Embodied-Memory/actions/runs/50034085659",
+  "job": 154239055758,
+  "source": "observed completed GitHub Actions job output",
+  "analysis": {
+    "scope": "paired synthetic seed-level percentile bootstrap; marginal intervals without multiplicity adjustment",
+    "baseline": "nearest",
+    "candidate": "context_cost",
+    "draws": 4000,
+    "groups": {
+      "0.55": {
+        "success_rate": {
+          "n": 30,
+          "mean_difference": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "positive": 0,
+          "negative": 0,
+          "ties": 30,
+          "baseline_mean": 0.9091666666666667,
+          "candidate_mean": 0.9091666666666667
+        },
+        "mean_travel_cost": {
+          "n": 30,
+          "mean_difference": 4.225833333333333,
+          "ci95": [
+            3.9805069444444445,
+            4.487229166666666
+          ],
+          "positive": 30,
+          "negative": 0,
+          "ties": 0,
+          "baseline_mean": 7.141388888888889,
+          "candidate_mean": 11.367222222222223
+        },
+        "mean_visits": {
+          "n": 30,
+          "mean_difference": -1.0061111111111112,
+          "ci95": [
+            -1.0588958333333334,
+            -0.9558333333333334
+          ],
+          "positive": 0,
+          "negative": 30,
+          "ties": 0,
+          "baseline_mean": 6.334444444444444,
+          "candidate_mean": 5.328333333333333
+        }
+      },
+      "0.85": {
+        "success_rate": {
+          "n": 30,
+          "mean_difference": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "positive": 0,
+          "negative": 0,
+          "ties": 30,
+          "baseline_mean": 0.9983333333333333,
+          "candidate_mean": 0.9983333333333333
+        },
+        "mean_travel_cost": {
+          "n": 30,
+          "mean_difference": 1.5238888888888888,
+          "ci95": [
+            1.4155555555555557,
+            1.6266666666666667
+          ],
+          "positive": 30,
+          "negative": 0,
+          "ties": 0,
+          "baseline_mean": 4.078888888888889,
+          "candidate_mean": 5.602777777777778
+        },
+        "mean_visits": {
+          "n": 30,
+          "mean_difference": -1.0747222222222221,
+          "ci95": [
+            -1.1308333333333334,
+            -1.017777777777778
+          ],
+          "positive": 0,
+          "negative": 30,
+          "ties": 0,
+          "baseline_mean": 3.7688888888888887,
+          "candidate_mean": 2.694166666666667
+        }
+      },
+      "1.0": {
+        "success_rate": {
+          "n": 30,
+          "mean_difference": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "positive": 0,
+          "negative": 0,
+          "ties": 30,
+          "baseline_mean": 1,
+          "candidate_mean": 1
+        },
+        "mean_travel_cost": {
+          "n": 30,
+          "mean_difference": 0.665,
+          "ci95": [
+            0.6022222222222222,
+            0.7294444444444446
+          ],
+          "positive": 30,
+          "negative": 0,
+          "ties": 0,
+          "baseline_mean": 3.1041666666666665,
+          "candidate_mean": 3.7691666666666666
+        },
+        "mean_visits": {
+          "n": 30,
+          "mean_difference": -1.0475,
+          "ci95": [
+            -1.1033402777777777,
+            -0.9930555555555556
+          ],
+          "positive": 0,
+          "negative": 30,
+          "ties": 0,
+          "baseline_mean": 2.9069444444444446,
+          "candidate_mean": 1.8594444444444445
+        }
+      }
+    }
+  }
+}
