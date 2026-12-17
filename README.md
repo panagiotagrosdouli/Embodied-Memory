@@ -1,5 +1,14 @@
 # Embodied-Memory
 
+## Actual Gazebo + RViz2 recording
+
+[![Native Gazebo and RViz2 desktop capture](docs/native/preview.png)](docs/native/mission.mp4)
+
+**[Watch native MP4](docs/native/mission.mp4)** · [Mission telemetry](docs/native/mission.json) · [ROS bag summary](docs/native/bag_info.txt) · [Run provenance](docs/native/provenance.txt) · [SHA-256](docs/native/SHA256SUMS)
+
+ROS 2 Jazzy / Gazebo Harmonic / RViz2 · 12.1 s · 1600 × 900. The selected room was lab; final ground-truth error was about 0.138 m. Object observations were scripted.
+
+
 **Native Gazebo / RViz2:** [Commissioning protocol](docs/NATIVE_DEMO.md) · [Native CI and recording](https://github.com/panagiotagrosdouli/Embodied-Memory/actions/workflows/native-demo.yml). Native evidence and mission outcome must be verified before claiming success.
 
 ## Earlier ROS 2 algorithm visualization (not Gazebo footage)
